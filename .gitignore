@@ -1,0 +1,12 @@
+# Harbor run outputs
+jobs/
+
+# OS junk
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Original broken task archive (not part of the task)
+fix-task-broken.tar.gz
